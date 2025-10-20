@@ -1,0 +1,12 @@
+opencv-python
+numpy
+psycopg2-binary
+python-dotenv
+pytesseract
+transformers 
+torch 
+torchvision
+protobuf
+tiktoken
+sentencepiece
+Pillow
